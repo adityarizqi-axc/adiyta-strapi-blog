@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_dynamic_zone_pricings",
+  "info": {
+    "displayName": "Pricing",
+    "icon": "shoppingCart",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "ProfilePhoto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Name": {
+      "type": "string"
+    },
+    "Tagline": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Email": {
+      "type": "email"
+    }
+  }
+}
